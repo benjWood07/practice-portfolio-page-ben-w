@@ -36,22 +36,18 @@ body {
     max-width: 800px;
 }
 
-.profile-container {
-    display: flex;
-    align-items: center;
-    gap: 2rem;
-}
-
-.profile-picture {
-    border-radius: 0%;
-    border: 4px solid #747577;
-    width: 200px;
-    height: 200px;
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto irem;
 }
 
 .about-text {
     flex: 1;
     min-width: 300px;
+    text-align: center;
 }
 
 .about-text h2 {
@@ -87,6 +83,40 @@ body {
     gap: 1rem;
 }
 
+fieldset {
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    font-family: Arial, sans-serif;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #34495e;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+textarea:focus {
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
 #main-footer {
     background-color: #b8b5b6;
     color: white;
@@ -94,4 +124,3 @@ body {
     padding: 2rem;
     margin-top: 2rem;
 }
-

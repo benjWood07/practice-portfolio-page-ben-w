@@ -9,15 +9,15 @@
 <body>
     <header id="main-header">
         <h1>Ben Woods</h1>
-        <p class="tagline">Web Developer: In Training</p>
+        <p class="tagline">Full Stack Developer: In Training</p>
     </header>
 
     <section id="about-section">
+        <img src="profile-placeholder.jpg" alt="Profile Picture" />
         <div class="profile-container">
-            <img src="https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21812.png&h=200&w=200" alt="Profile Picture" class="profile-picture">
             <div class="about-text">
                 <h2>About Me</h2>
-                <p>Hello! I'm Ben, and this is my profile page. There are many like it, but this one is mine!</p>
+                <p>Hello! I'm Ben, and this is my profile page. I'm hoping to transition from a Data Analyst role to a Full Stack Developer. I just got married on June 13th, 2025. Outside of work, my wife and I like to get as far off the grid as possible and escape the tech world. I like to search out new music, play the guitar, and I'm learning to play the piano.</p>
             </div>
         </div>
     </section>
@@ -31,6 +31,35 @@
             <li>Problem Solving</li>
         </ul>
     </section>
+
+    <fieldset>
+        <legend>Visitor Contact Form</legend>
+    
+        <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required minlength="2"
+                maxlength="50">
+        </div>
+    
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required
+                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+        </div>
+        
+        <div class="form-group">
+            <label for="comments">Comments *</label>
+            <textarea 
+                id="comments" 
+                name="comments" 
+                placeholder="Please provide your detailed feedback here..."
+                required
+                minlength="10"
+                maxlength="500"
+                rows="5"
+            ></textarea>
+        </div>
+    </fieldset>
 
     <footer id="main-footer">
         <p>&copy; 2025 Ben Woods. All rights reserved.</p>
